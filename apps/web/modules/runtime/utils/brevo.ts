@@ -4,7 +4,7 @@
  * Never put the secret REST API key (xkeysib-…) here.
  * Leave empty to disable Brevo tracking.
  */
-export const BREVO_CLIENT_KEY = '';
+export const BREVO_CLIENT_KEY = 'test';
 
 /** Name of the Brevo entry in the cookie bar (also an i18n key). */
 export const BREVO_COOKIE_NAME = 'CookieBar.marketing.cookies.brevo.name';
