@@ -64,6 +64,15 @@
         "callToAction": "Finden"
     },
     "CookieBar": {
+        "marketing": {
+            "cookies": {
+                "brevo": {
+                    "name": "Brevo",
+                    "provider": "Brevo (Sendinblue SAS)",
+                    "status": "Übermittelt nach einer Bestellung die Bestelldaten (Bestellnummer, Warenwert, Artikel, E-Mail-Adresse) an Brevo, um personalisierte Marketing-E-Mails zu ermöglichen."
+                }
+            }
+        },
         "statistics": {
             "cookies": {
                 "matomo": {
