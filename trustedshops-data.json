@@ -1,10 +1,17 @@
 {
-  "rating365": 4.79,
-  "count365": 98,
-  "overallCount": 429,
-  "calculatedAt": "2026-12-06T04:04:36.638Z",
-  "lastUpdated": "2026-12-06T09:35:44.872Z",
+  "rating365": 4.77,
+  "count365": 99,
+  "overallCount": 430,
+  "calculatedAt": "2026-12-07T04:16:43.742Z",
+  "lastUpdated": "2026-12-07T10:39:32.733Z",
   "reviews": [
+    {
+      "name": "Community-Mitglied",
+      "title": "Leider nicht alle Artikel",
+      "comment": "Leider nicht alle Artikel , trotz vorrätig im Onlineshop \n",
+      "rating": 3,
+      "submittedAt": "2026-12-06T12:07:56.375Z"
+    },
     {
       "name": "Community-Mitglied",
       "title": "Gute Qualität und Paßform",
@@ -137,13 +144,6 @@
       "comment": "Tolle Qualität,  bequeme Passform. ",
       "rating": 5,
       "submittedAt": "2026-09-03T12:04:26.805Z"
-    },
-    {
-      "name": "Community-Mitglied",
-      "title": "Tolle Qualität",
-      "comment": "Tolle Qualität,  bequeme Passform ",
-      "rating": 5,
-      "submittedAt": "2026-09-03T12:03:18.210Z"
     }
   ]
 }
