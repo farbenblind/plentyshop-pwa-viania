@@ -1,10 +1,17 @@
 {
   "rating365": 4.77,
-  "count365": 99,
-  "overallCount": 430,
-  "calculatedAt": "2026-12-07T04:16:43.742Z",
-  "lastUpdated": "2026-12-07T10:39:32.733Z",
+  "count365": 100,
+  "overallCount": 431,
+  "calculatedAt": "2026-12-08T04:03:03.309Z",
+  "lastUpdated": "2026-12-08T12:30:51.764Z",
   "reviews": [
+    {
+      "name": "Community-Mitglied",
+      "title": "​Super Qualität und schnelle Lieferung ",
+      "comment": "​Ich bin wirklich sehr zufrieden mit meinem Einkauf. Die Qualität der Unterwäsche hat mich total überzeugt und die Lieferung war blitzschnell. Alles hat mir sehr gut gefallen, vielen Dank!",
+      "rating": 5,
+      "submittedAt": "2026-12-07T15:56:15.065Z"
+    },
     {
       "name": "Community-Mitglied",
       "title": "Leider nicht alle Artikel",
@@ -137,13 +144,6 @@
       "comment": "Es hat alles einwandfrei geklappt",
       "rating": 5,
       "submittedAt": "2026-09-09T08:22:01.999Z"
-    },
-    {
-      "name": "Community-Mitglied",
-      "title": "Tolle Qualität",
-      "comment": "Tolle Qualität,  bequeme Passform. ",
-      "rating": 5,
-      "submittedAt": "2026-09-03T12:04:26.805Z"
     }
   ]
 }
