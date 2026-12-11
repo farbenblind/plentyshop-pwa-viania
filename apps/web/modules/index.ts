@@ -4,6 +4,7 @@ import tailwindPlugin from 'tailwindcss/plugin';
 import defaultTheme from 'tailwindcss/defaultTheme';
 import type { CookieGroup } from '@plentymarkets/shop-core';
 import { MARKETING_COOKIE_GROUP_NAME, statisticsCookieGroup } from './runtime/utils/matomo';
+import { BREVO_CLIENT_KEY } from './runtime/utils/brevo';
 
 export default defineNuxtModule({
   async setup(options, nuxt) {
@@ -192,6 +193,16 @@ export default defineNuxtModule({
       { ...statisticsCookieGroup, id: cookieGroups.groups.length },
     );
     addPlugin(resolve('./runtime/plugins/matomo.client'));
+
+    /**
+     * Brevo order tracking (confirmation page).
+     * Uses Brevo's public tracker client key (Automation > Settings > Tracking code), which is
+     * safe to ship to the browser. Set it in runtime/utils/brevo.ts or override it with
+     * NUXT_PUBLIC_BREVO_CLIENT_KEY. Without a key the feature stays off.
+     */
+    nuxt.options.runtimeConfig.public.brevoClientKey = process.env.NUXT_PUBLIC_BREVO_CLIENT_KEY || BREVO_CLIENT_KEY;
+    addPlugin(resolve('./runtime/plugins/brevoCookie.server'));
+    addPlugin(resolve('./runtime/plugins/brevoTracking.client'));
 
     /**
      * override components

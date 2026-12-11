@@ -93,6 +93,7 @@
               v-bind="turnstileAttributes"
               ref="turnstileElement"
               v-model="turnstile"
+              :site-key="turnstileSiteKey"
               :options="{ theme: 'light' }"
               class="mt-4"
             />
@@ -165,13 +166,13 @@
   import { paths } from '~/utils/paths';
   import type { NewsletterSubscribeProps } from '~/components/blocks/NewsletterSubscribe/types';
   
-  const runtimeConfig = useRuntimeConfig();
   const { subscribe, loading } = useNewsletter();
   const { send } = useNotification();
   const localePath = useLocalePath();
   const props = defineProps<NewsletterSubscribeProps>();
   
-  const turnstileSiteKey = runtimeConfig.public?.turnstileSiteKey ?? '';
+  const { getSetting } = useSiteSettings('cloudflareTurnstileApiSiteKey');
+  const turnstileSiteKey = getSetting() ?? '';
   const turnstileElement = ref();
   const wrapperClass = 'focus-within:outline focus-within:outline-offset';
   
@@ -203,7 +204,7 @@
   const [privacyPolicy, privacyPolicyAttributes] = defineField('privacyPolicy');
   
   const subscribeNewsletter = async () => {
-    if (!meta.value.valid || !turnstile.value) {
+    if (!meta.value.valid || (turnstileSiteKey.length > 0 && !turnstile.value)) {
       return;
     }
   
