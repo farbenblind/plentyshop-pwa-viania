@@ -1,5 +1,5 @@
-import type { AddressData, Order } from '@plentymarkets/shop-api';
-import { orderGetters, productGetters } from '@plentymarkets/shop-api';
+import type { AddressData, CategoryTreeItem, Order, Product } from '@plentymarkets/shop-api';
+import { categoryTreeGetters, orderGetters } from '@plentymarkets/shop-api';
 import { BREVO_COOKIE_NAME, BREVO_SDK_URL } from '../utils/brevo';
 import type { BrevoQueue, BrevoWindow } from '../utils/types';
 
@@ -59,7 +59,34 @@ const buildContact = (order: Order, email: string) => {
   };
 };
 
-const buildOrderEvent = (order: Order) => {
+/** Walks the category tree along the URL's folders and returns the deepest category that matches. */
+const findCategoryByPath = (tree: CategoryTreeItem[], path: string | null) => {
+  const slugs = (path ?? '').split('/').filter(Boolean).slice(0, -1); // last part is the product itself
+  let level = tree;
+  let found: CategoryTreeItem | null = null;
+  for (const slug of slugs) {
+    const match = level.find((category) => categoryTreeGetters.getSlug(category) === slug);
+    if (!match) break;
+    found = match;
+    level = match.children ?? [];
+  }
+  return found;
+};
+
+/**
+ * The order's product data often has no category, so the default category is looked up in the
+ * shop's category tree, with the product URL's folders as a fallback.
+ */
+const getCategory = (tree: CategoryTreeItem[], product: Product | undefined, path: string | null) => {
+  const defaultCategory = product?.defaultCategories?.[0];
+  if (defaultCategory?.name) return defaultCategory.name;
+  const category =
+    (defaultCategory && categoryTreeGetters.findCategoryById(tree, defaultCategory.id)) ||
+    findCategoryByPath(tree, path);
+  return category ? categoryTreeGetters.getName(category) : '';
+};
+
+const buildOrderEvent = (order: Order, tree: CategoryTreeItem[]) => {
   const totals = orderGetters.getTotals(order);
   const orderId = orderGetters.getId(order);
   return {
@@ -73,15 +100,16 @@ const buildOrderEvent = (order: Order) => {
       url: window.location.origin,
       items: orderGetters.getItems(order).map((item) => {
         const variationId = orderGetters.getItemVariationId(item);
-        const product = order.variations?.[variationId];
+        const product = order.variations?.[variationId] as Product | undefined;
+        const path = orderGetters.getOrderVariationPath(order, item);
         return {
-          id: product ? productGetters.getItemId(product) : '',
+          id: String(product?.item?.id ?? ''),
           variant_id: String(variationId),
           name: orderGetters.getItemName(item),
-          category: product ? productGetters.getCategoryName(product) : '',
+          category: getCategory(tree, product, path),
           price: orderGetters.getItemPrice(item),
           quantity: orderGetters.getItemQty(item),
-          url: toAbsoluteUrl(orderGetters.getOrderVariationPath(order, item)),
+          url: toAbsoluteUrl(path),
           image: toAbsoluteUrl(orderGetters.getOrderVariationImage(order, item)),
         };
       }),
@@ -106,6 +134,7 @@ export default defineNuxtPlugin({
     const route = useRoute();
     const { consent } = useCookieConsent(BREVO_COOKIE_NAME);
     const { data: order } = useCustomerOrder('soft-login');
+    const { data: categoryTree } = useCategoryTree();
 
     const track = () => {
       if (!consent.value || !order.value || !route.path.includes(paths.confirmation)) return;
@@ -118,7 +147,7 @@ export default defineNuxtPlugin({
         'track',
         'order_completed',
         buildContact(order.value, email),
-        buildOrderEvent(order.value),
+        buildOrderEvent(order.value, categoryTree.value ?? []),
       ]);
       markSent(orderId);
     };
