@@ -1,10 +1,24 @@
 {
   "rating365": 4.77,
-  "count365": 98,
-  "overallCount": 433,
-  "calculatedAt": "2026-12-14T04:15:02.534Z",
-  "lastUpdated": "2026-12-14T16:30:03.396Z",
+  "count365": 100,
+  "overallCount": 435,
+  "calculatedAt": "2026-12-15T13:59:41.832Z",
+  "lastUpdated": "2026-12-15T20:56:39.367Z",
   "reviews": [
+    {
+      "name": "Community-Mitglied",
+      "title": "Schnelle Lieferung, sehr gute Qualität",
+      "comment": "Schnelle Lieferung, sehr gute Qualität ... immer wieder",
+      "rating": 5,
+      "submittedAt": "2026-12-15T13:59:11.492Z"
+    },
+    {
+      "name": "Community-Mitglied",
+      "title": "Professionell",
+      "comment": "Ich habe die Artikel zurückgegeben und mich für ein anderes Modell entschieden. Gesamte Rückabwicklung ging unkompliziert und kostenfrei.",
+      "rating": 5,
+      "submittedAt": "2026-12-15T11:41:28.806Z"
+    },
     {
       "name": "Community-Mitglied",
       "title": "​Super Qualität und schnelle Lieferung ",
@@ -130,20 +144,6 @@
       "comment": "Hat alles super geklappt gute Ware. ",
       "rating": 5,
       "submittedAt": "2026-09-11T12:03:08.523Z"
-    },
-    {
-      "name": "Community-Mitglied",
-      "title": "Gerne wieder",
-      "comment": "Die Bestellung wurde sehr schnell erledigt und die Lieferung erfolgte sofort. \nGerne wieder.",
-      "rating": 5,
-      "submittedAt": "2026-09-10T14:39:31.733Z"
-    },
-    {
-      "name": "Community-Mitglied",
-      "title": "Es hat alles einwandfrei geklappt",
-      "comment": "Es hat alles einwandfrei geklappt",
-      "rating": 5,
-      "submittedAt": "2026-09-09T08:22:01.999Z"
     }
   ]
 }
