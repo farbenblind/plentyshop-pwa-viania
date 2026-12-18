@@ -1,10 +1,17 @@
 {
   "rating365": 4.78,
-  "count365": 99,
-  "overallCount": 435,
-  "calculatedAt": "2026-12-16T04:14:42.982Z",
-  "lastUpdated": "2026-12-16T12:56:48.995Z",
+  "count365": 100,
+  "overallCount": 436,
+  "calculatedAt": "2026-12-18T04:07:42.057Z",
+  "lastUpdated": "2026-12-18T07:26:55.527Z",
   "reviews": [
+    {
+      "name": "Community-Mitglied",
+      "title": "Lieferung und Ware top",
+      "comment": "Sehr schnelle, einwandfreie Lieferung und qualitativ hochwertige Ware. Ich bestelle gerne wieder! ",
+      "rating": 5,
+      "submittedAt": "2026-12-17T13:41:23.148Z"
+    },
     {
       "name": "Community-Mitglied",
       "title": "Schnelle Lieferung, sehr gute Qualität",
@@ -137,13 +144,6 @@
       "comment": "👍🏻Beide Modelle sitzen gut und ich bin sehr zufrieden. Danke für die schnelle Lieferung. ",
       "rating": 5,
       "submittedAt": "2026-09-15T11:42:52.658Z"
-    },
-    {
-      "name": "Community-Mitglied",
-      "title": "Hat alles super geklappt gute Ware",
-      "comment": "Hat alles super geklappt gute Ware. ",
-      "rating": 5,
-      "submittedAt": "2026-09-11T12:03:08.523Z"
     }
   ]
 }
