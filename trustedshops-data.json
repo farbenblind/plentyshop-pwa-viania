@@ -1,10 +1,17 @@
 {
   "rating365": 4.78,
-  "count365": 100,
-  "overallCount": 436,
-  "calculatedAt": "2026-12-23T04:15:33.033Z",
-  "lastUpdated": "2026-12-23T07:58:35.427Z",
+  "count365": 101,
+  "overallCount": 437,
+  "calculatedAt": "2026-12-24T04:08:16.541Z",
+  "lastUpdated": "2026-12-24T07:58:58.932Z",
   "reviews": [
+    {
+      "name": "Community-Mitglied",
+      "title": "Sehr schnelle Lieferung",
+      "comment": "Sehr schnelle Lieferung, hervorragende Qualitaet seit Jahren.",
+      "rating": 5,
+      "submittedAt": "2026-12-23T12:57:48.958Z"
+    },
     {
       "name": "Community-Mitglied",
       "title": "Lieferung und Ware top",
@@ -137,13 +144,6 @@
       "comment": "Sehr schöne Wäsche aus 100% Baumwolle. Ich kann sie nur weiter empfehlen. 👍🏻",
       "rating": 5,
       "submittedAt": "2026-09-16T11:50:57.781Z"
-    },
-    {
-      "name": "Community-Mitglied",
-      "title": "👍🏻",
-      "comment": "👍🏻Beide Modelle sitzen gut und ich bin sehr zufrieden. Danke für die schnelle Lieferung. ",
-      "rating": 5,
-      "submittedAt": "2026-09-15T11:42:52.658Z"
     }
   ]
 }
