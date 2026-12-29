@@ -1,10 +1,17 @@
 {
   "rating365": 4.79,
   "count365": 104,
-  "overallCount": 440,
-  "calculatedAt": "2026-12-28T04:08:01.171Z",
-  "lastUpdated": "2026-12-28T08:57:27.462Z",
+  "overallCount": 441,
+  "calculatedAt": "2026-12-29T04:11:13.285Z",
+  "lastUpdated": "2026-12-29T08:54:22.621Z",
   "reviews": [
+    {
+      "name": "Community-Mitglied",
+      "title": "Einfache Bestellung",
+      "comment": "Einfache Bestellung, schnelle Lieferung, gerne wieder ",
+      "rating": 5,
+      "submittedAt": "2026-12-28T11:53:20.198Z"
+    },
     {
       "name": "Community-Mitglied",
       "title": "Super Bh s",
@@ -137,13 +144,6 @@
       "comment": "Alles bestens gerne wieder 👍🏻",
       "rating": 5,
       "submittedAt": "2026-10-04T19:12:38.104Z"
-    },
-    {
-      "name": "Community-Mitglied",
-      "title": "Der Shop ist gut",
-      "comment": "Der Shop ist gut, Bestellung ohne Probleme und Lieferung kam sehr schnell.\nDie bestellten BH's (VIANIA Soft-BH 184460 Helga ohne Bügel Komfortträger vorgeformte Cups Farbe Cream) hatten eine sehr schlechte Passform, das Material war lapperich und sie boten keinerlei Halt. Die BH's gingen sofort wieder zurück. Ich war von dem BH alles in allem sehr enttäuscht, bin von Viana viel besseres gewöhnt. Leider hat die Qualität des Materials und auch die Qualität der Passform sehr nachgelassen - schade. Diesen BH würde ich definitiv nicht zum Kauf empfehlen.",
-      "rating": 4,
-      "submittedAt": "2026-10-03T09:58:52.266Z"
     }
   ]
 }
